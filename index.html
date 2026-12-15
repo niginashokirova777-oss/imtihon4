@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Virtual Zoopark</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="top-banner">
+    Xush kelibsiz,Virtual Zooparkga!
+  </header>
+
+  <main class="container">
+    <p class="intro-text">
+      Bu yerda siz turli <strong>hayvonlarni</strong> haqida qiziqarli malumotlar topishingiz mumkin.
+    </p>
+
+    <h2 class="section-heading">Bizning hayvonlar</h2>
+    <ul class="animal-list">
+      <li><strong>Arslonlar</strong> - o'rmon qirollari</li>
+      <li><strong>Fillar</strong> - yer yuzidagi eng katta quruqlik hayvonlari</li>
+    </ul>
+
+    <div class="yellow-bar">Hayvonlar haqida qiziqarli faktlar</div>
+
+    <div class="gallery-grid">
+      <img
+        src="https://cdn.tourradar.com/s3/tour/720x480/216312_60688bee4e022.jpg"
+        alt="Daraxtdagi sherlar"
+      />
+      <img
+        src="https://gdb.voanews.com/b3b5f227-4d4f-4e38-ab0e-a71e5adb0153_w1200_h630.jpg"
+        alt="Yotgan erkak arslon"
+      />
+    </div>
+
+    <div class="yellow-bar">Hayvonlarni ko'rish</div>
+
+    <div class="video-wrapper">
+      <!-- YOUTUBE_VIDEO_ID o'rniga kerakli YouTube video ID sini yozing -->
+      <iframe
+        src="https://www.youtube.com/embed/YOUTUBE_VIDEO_ID"
+        title="Africa Wildlife 4K - Lion Cub Super Cute and Adorable"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+        allowfullscreen
+      ></iframe>
+    </div>
+
+    <form id="zooForm">
+      <div class="form-group">
+        <label for="comment" class="form-label">O'z fikringizni yozib qoldiring</label>
+        <textarea id="comment" name="comment"></textarea>
+      </div>
+
+      <div class="form-group">
+        <div class="form-label">Sevimli hayvongiz qaysi</div>
+        <label class="radio-item">
+          <input type="radio" name="favorite_animal" value="Arslon" />
+          <span>Arslon</span>
+        </label>
+        <label class="radio-item">
+          <input type="radio" name="favorite_animal" value="Fil" />
+          <span>Fil</span>
+        </label>
+      </div>
+
+      <button type="submit" class="submit-btn">Jo'natish</button>
+    </form>
+
+    <div class="yellow-bar">Hayvonlar haqida to'liq ma'lumotlar jadvali</div>
+
+    <table class="info-table">
+      <thead>
+        <tr>
+          <th class="col-animal">Hayvon</th>
+          <th class="col-fact">Qiziqarli fakt</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="animal-cell">Arslon</td>
+          <td class="fact-cell">Arslonlar kunning 20 soatini uyqu bilan o'tkazishadi</td>
+        </tr>
+        <tr>
+          <td class="animal-cell">Fil</td>
+          <td class="fact-cell">Fillar suvni o'zlarini burni bilan ichishadi</td>
+        </tr>
+      </tbody>
+    </table>
+  </main>
+
+  <script>
+    document.getElementById("zooForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+      alert("Fikringiz va tanlovingiz qabul qilindi!");
+    });
+  </script>
+
+</body>
+</html>
+</body>
+</html>

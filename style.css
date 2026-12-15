@@ -1,0 +1,170 @@
+* {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #ffffff;
+      color: #111111;
+    }
+
+    /* Yuqori sarlavha chizig'i */
+    .top-banner {
+      background-color: #154c9e;
+      color: #ffffff;
+      text-align: center;
+      padding: 10px 16px;
+      font-size: 20px;
+      font-weight: bold;
+    }
+
+    .container {
+      padding: 12px 14px 24px;
+    }
+
+    .intro-text {
+      margin: 0 0 12px;
+      font-size: 13px;
+    }
+
+    .intro-text strong {
+      font-style: italic;
+    }
+
+    h2.section-heading {
+      margin: 14px 0 8px;
+      font-size: 18px;
+      font-weight: bold;
+    }
+
+    ul.animal-list {
+      margin: 0 0 14px;
+      padding-left: 20px;
+      font-size: 13px;
+      line-height: 1.5;
+    }
+
+    /* Sariq bo'lim sarlavhalari */
+    .yellow-bar {
+      background-color: #f7f700;
+      color: #154c9e;
+      text-align: center;
+      font-weight: bold;
+      font-size: 16px;
+      padding: 6px 10px;
+      margin: 14px 0 12px;
+    }
+
+    /* 2 ta rasm yonma-yon */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .gallery-grid img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      display: block;
+    }
+
+    /* Video qismi */
+    .video-wrapper {
+      display: flex;
+      justify-content: center;
+      background-color: #000000;
+      padding: 8px 0;
+      margin-bottom: 14px;
+    }
+
+    .video-wrapper iframe {
+      width: 560px;
+      max-width: 100%;
+      height: 315px;
+      border: 0;
+    }
+
+    /* Forma qismi */
+    .form-group {
+      margin-bottom: 12px;
+    }
+
+    .form-label {
+      display: block;
+      font-weight: bold;
+      font-size: 15px;
+      margin-bottom: 6px;
+    }
+
+    textarea {
+      width: 100%;
+      height: 54px;
+      border: 1px solid #888888;
+      padding: 6px;
+      font-family: Arial, sans-serif;
+      font-size: 13px;
+      resize: vertical;
+    }
+
+    .radio-item {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 13px;
+      margin-bottom: 4px;
+    }
+
+    .submit-btn {
+      background-color: #6799cc;
+      color: #ffffff;
+      border: none;
+      padding: 8px 46px;
+      font-size: 15px;
+      cursor: pointer;
+      margin-top: 6px;
+    }
+
+    .submit-btn:hover {
+      background-color: #5485b8;
+    }
+
+    /* Jadval qismi */
+    table.info-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+      font-size: 12px;
+    }
+
+    table.info-table th,
+    table.info-table td {
+      border: 1px solid #2c2c2c;
+      padding: 6px 10px;
+      text-align: center;
+    }
+
+    table.info-table th.col-animal {
+      background-color: #0b7a28;
+      color: #ffffff;
+      width: 18%;
+    }
+
+    table.info-table th.col-fact {
+      background-color: #0a25a8;
+      color: #ffffff;
+      width: 82%;
+    }
+
+    table.info-table td.animal-cell {
+      background-color: #e01b1b;
+      color: #ffffff;
+      font-weight: bold;
+    }
+
+    table.info-table td.fact-cell {
+      background-color: #0d0d0d;
+      color: #ffffff;
+    }
